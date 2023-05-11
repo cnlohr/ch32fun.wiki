@@ -1,6 +1,7 @@
 # Features
 
-## [Examples](https://github.com/cnlohr/ch32v003fun/wiki/Examples) using ch32v003fun (not as many as using the HAL)
+## [Examples]() 
+using ch32v003fun (not as many as using the HAL)
 ## minichlink
 "minichlink" programmer/debugger software which can use
   * The [WCH CH-Link]() with libusb, for cross-platform use
@@ -13,7 +14,7 @@ An extra copy of libgcc so you can use unusual risc-v build chains, located in t
 ## Single file header/source
 ch32v003fun.[h,c] -- single self-contained source file and header file for compling apps for the ch32v003.
 
-## [Fast debug printf](
+## [Fast debug printf](https://github.com/cnlohr/ch32v003fun/wiki)
 With some programmers/debuggers, the ability to "printf" back through the link for debugging.
 ## A demo bootloader.
 
