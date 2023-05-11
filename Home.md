@@ -6,6 +6,7 @@ An open source software development stack for the CH32V003, a 10 cent 48 MHz RIS
 * Instructions for [installation](https://github.com/cnlohr/ch32v003fun/wiki/Installation)
 * [Features](https://github.com/cnlohr/ch32v003fun/wiki/Features) of the package
 * Info on the chips (with pinout diagrams) and limits of each package
+* [Examples](https://github.com/cnlohr/ch32v003fun/wiki/Examples) to demonstrate how to use various chip functions
 
 ## Docs and Links
  * https://raw.githubusercontent.com/openwch/ch32v003/main/RISC-V%20QingKeV2%20Microprocessor%20Debug%20Manual.pdf Debugging Manual
