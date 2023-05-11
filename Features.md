@@ -4,10 +4,10 @@
 using ch32v003fun (not as many as using the HAL)
 ## minichlink
 "minichlink" programmer/debugger software which can use
-  * The [WCH CH-Link]() with libusb, for cross-platform use
-  * An STM32F042 Programmer, the [NHC-Link042]()
+  * The [WCH CH-Link](http://www.wch-ic.com/products/WCH-Link.html) with libusb, for cross-platform use
+  * An STM32F042 Programmer, the [NHC-Link042](https://github.com/cnlohr/ch32v003fun/tree/master/NHC-Link042)
   * An ESP32S2 Programmer, the [esp32s2-funprog](https://github.com/cnlohr/esp32s2-cookbook/tree/master/ch32v003programmer)
-  * The official [WCH Link-E] Programmer.
+  * The official [WCH Link-E](http://www.wch-ic.com/products/WCH-Link.html) Programmer.
 
 ## Standalone libgcc
 An extra copy of libgcc so you can use unusual risc-v build chains, located in the `misc/libgcc.a`.
@@ -24,15 +24,3 @@ With some programmers/debuggers, the ability to "printf" back through the link f
 * Full-chip-write for faster flash.
 * Support for `NHC-Link042`
 * More demos!
-
-## A fast "printf" debug over the programming interface.
-
-And by fast I mean very fast. Typically around 36kBytes/sec. 
-
-```
-./minichlink -T | pv > /dev/null
-Found ESP32S2 Programmer
- 536KiB 0:00:15 [36.7KiB/s] [        <=>                     ]
-```
-
-You can just try out the `debugprintf` project, or call `SetupDebugPrintf();` and `printf()` away.
