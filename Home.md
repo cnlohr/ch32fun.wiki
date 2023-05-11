@@ -3,8 +3,8 @@
 An open source software development stack for the CH32V003, a 10 cent 48 MHz RISC-V Microcontroller 
 
 
-* Instructions for installation
-* Features of the package
+* Instructions for [installation](https://github.com/cnlohr/ch32v003fun/wiki/Installation)
+* [Features](https://github.com/cnlohr/ch32v003fun/wiki/Features) of the package
 * Info on the chips (with pinout diagrams) and limits of each package
 
 ## Docs and Links
