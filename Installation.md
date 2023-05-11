@@ -12,3 +12,5 @@
 install the RISC-V toolchain with homebrew following [these instructions](https://github.com/riscv-software-src/homebrew-riscv)
 
 You can use the pre-compiled minichlink or go to minichlink dir and `make` it.
+
+After installation you can move on to [Building and Flashing](https://github.com/cnlohr/ch32v003fun/wiki/Building)
