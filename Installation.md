@@ -1,4 +1,3 @@
-# Installation
 ## Debian and WSL
 `apt-get install build-essential libnewlib-dev gcc-riscv64-unknown-elf libusb-1.0-0-dev libudev-dev`
 
