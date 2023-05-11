@@ -14,7 +14,7 @@ An extra copy of libgcc so you can use unusual risc-v build chains, located in t
 ## Single file header/source
 ch32v003fun.[h,c] -- single self-contained source file and header file for compling apps for the ch32v003.
 
-## [Fast debug printf](https://github.com/cnlohr/ch32v003fun/wiki)
+## [Fast debug printf](https://github.com/cnlohr/ch32v003fun/wiki/Debug-printf)
 With some programmers/debuggers, the ability to "printf" back through the link for debugging.
 ## A demo bootloader.
 
