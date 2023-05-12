@@ -1,7 +1,5 @@
-## [GPIO](https://github.com/cnlohr/ch32v003fun/tree/master/examples/GPIO) 
-Arduino like GPIO functions
-## [GPIO_analogRead](https://github.com/cnlohr/ch32v003fun/tree/master/examples/GPIO_analogRead)
-Arduino like analog input functions
+* [GPIO](https://github.com/cnlohr/ch32v003fun/tree/master/examples/GPIO) -- Arduino like GPIO functions
+* [GPIO_analogRead](https://github.com/cnlohr/ch32v003fun/tree/master/examples/GPIO_analogRead) -- Arduino like analog input functions
 * [MCOtest](https://github.com/cnlohr/ch32v003fun/tree/master/examples/MCOtest) -- How to route internal clocks to the external MCO pin
 * [adc_dma_opamp](https://github.com/cnlohr/ch32v003fun/tree/master/examples/adc_dma_opamp) -- How to use DMA to read multiple A/D channels as well as how to use the op-amp
 * [adc_polled](https://github.com/cnlohr/ch32v003fun/tree/master/examples/adc_polled) -- Simple A/D conversion example
