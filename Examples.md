@@ -20,7 +20,6 @@
 * [spi_dac](https://github.com/cnlohr/ch32v003fun/tree/master/examples/spi_dac) -- How to setup SPI with DMA to control an external I2S DAC
 * [spi_oled](https://github.com/cnlohr/ch32v003fun/tree/master/examples/spi_oled) -- How to use the SPI peripherial and an SSD1306 example library
 * [systick_irq](https://github.com/cnlohr/ch32v003fun/tree/master/examples/systick_irq) -- How to setup the SYSTICK to generate periodic interrupts
-* [systick_irq_millis](https://github.com/cnlohr/ch32v003fun/tree/master/examples/systick_irq_millis) -- How to setup the SYSTICK to generate periodic interrupts and use them for an Arduino like millis() delay function
 * [tim1_pwm](https://github.com/cnlohr/ch32v003fun/tree/master/examples/tim1_pwm) -- How to use Timer1 (Advanced Control Timer) to generate PWM signals
 * [uartdemo](https://github.com/cnlohr/ch32v003fun/tree/master/examples/uartdemo) -- How to use the UART peripherial
 * [ws2812bdemo](https://github.com/cnlohr/ch32v003fun/tree/master/examples/ws2812bdemo) -- An example of using the SPI peripherial with DMA to control WS2812B LEDs
