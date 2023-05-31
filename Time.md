@@ -9,7 +9,7 @@ To unlock 48MHz, you need to `#define SYSTICK_USE_HCLK` before including `ch32v0
 |				    | formula		   | 6MHz       | 48MHz
 |-------------------|------------------|------------|--------------
 | rollover			| ((2^32)-1)/f	   | 715s       | 89.5s
-| time resolution	| 1/f              | 167ns      | 20.8◌̅3ns
+| time resolution	| 1/f              | 167ns      | 20.8333...ns
 
 
 ## rollover
