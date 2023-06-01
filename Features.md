@@ -3,6 +3,7 @@
 ## Instructions
 * [Time by SysTick](https://github.com/cnlohr/ch32v003fun/wiki/Time) shows how to schedule your program flow using the SysTick counter
 * [Fast debug printf](https://github.com/cnlohr/ch32v003fun/wiki/Debug-printf) explains how the SWIO debug interface can be used to "printf" (only with some programmers)
+* enabling [reset](https://github.com/cnlohr/ch32v003fun/wiki/reset) through NRST button
 
 
 ## [Examples]() 
