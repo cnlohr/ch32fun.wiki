@@ -6,11 +6,12 @@
  Then from AUR install `riscv64-unknown-elf-gcc, riscv64-unknown-elf-binutils, riscv64-unknown-elf-newlib` (will compile for a long time).
 
 ## Windows
- download and install (to system) [this copy](https://gnutoolchains.com/risc-v/) of GCC10. 
+Download and install (to system) [this copy](https://gnutoolchains.com/risc-v/) of GCC10. 
+The `minichlink.exe` file is already ready to go in the `minichlink` folder.
 
 ## MacOS 
 install the RISC-V toolchain with homebrew following [these instructions](https://github.com/riscv-software-src/homebrew-riscv)
 
-You can use the pre-compiled minichlink or go to minichlink dir and `make` it.
+To get `minichlink`, please go to the `minichlink` directory and `make` it or ~~you can use the pre-compiled minichlink~~.
 
 After installation you can move on to [Building and Flashing](https://github.com/cnlohr/ch32v003fun/wiki/Building)
