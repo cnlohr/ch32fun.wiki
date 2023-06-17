@@ -12,7 +12,7 @@ In general, for minichlink, the flashing/debugging utility, you can use the pre-
 Download and install (to system) [this copy](https://gnutoolchains.com/risc-v/) of GCC10. 
 The `minichlink.exe` file is already ready to go in the `minichlink` folder.
 
-In Windows, if you want to use minichlink with the LinkE, you will need to use Zadig to install WinUSB to the WCH-Link interface 0.  
+In Windows, if you want to use minichlink with the LinkE, you will need to use [Zadig](https://zadig.akeo.ie/) to install WinUSB to the WCH-Link interface 0.  
 
 ## MacOS 
 install the RISC-V toolchain with homebrew following [these instructions](https://github.com/riscv-software-src/homebrew-riscv)
@@ -45,7 +45,8 @@ To use the WCH-Link in WSL, it is required to "attach" the USB hardware on the W
 9. For unknown reasons, you must run make under root access in order to connect to the programmer with minichlink.  Recommend running `sudo make` when building and programming projects using WSL. This may work too (to be confirmed):
 
 
-### non-root access on linux
+## Non-root access on linux
+
 Unlike serial interfaces, by default, the USB device is owned by root, has group set to root and everyone else may only read by default.
 The way to allow non-root users/groups to be able to access devices is via udev rules.
 
