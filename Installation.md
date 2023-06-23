@@ -8,6 +8,21 @@ In general, for minichlink, the flashing/debugging utility, you can use the pre-
 `sudo pacman -S base-devel libusb`
  Then from AUR install `riscv64-unknown-elf-gcc, riscv64-unknown-elf-binutils, riscv64-unknown-elf-newlib` (will compile for a long time).
 
+## Linux with manual risc-v GCC build (not recommended)
+
+Install prerequisites from [riscv-gnu-toolchain](https://github.com/riscv-collab/riscv-gnu-toolchain).
+
+You can build the RISC-V toolchain yourself, but be aware it will take about 1-2 hours and use 15GB!
+
+```sh
+git clone https://github.com/riscv-collab/riscv-gnu-toolchain
+cd riscv-gnu-toolchain
+git submodule update --init
+./configure --prefix=/opt/rv32ec --with-arch=rv32ec --with-abi=ilp32e
+make
+```
+Maybe some day soon `xw` will be available?
+
 ## Windows
 Download and install (to system) [this copy](https://gnutoolchains.com/risc-v/) of GCC10. 
 The `minichlink.exe` file is already ready to go in the `minichlink` folder.
