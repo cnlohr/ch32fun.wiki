@@ -34,7 +34,7 @@ There are four ways to use SysTick to keep time.
 ```
 uint32_t future_event = 0;
 
-if (((int32_t)SysTick->CNT - future_event) > 0) {
+if ( ((int32_t)( SysTick->CNT - future_event )) > 0 ) {
     // do something
     future_event = SysTick->CNT + interval;
 }
