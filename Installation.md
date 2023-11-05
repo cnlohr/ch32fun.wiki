@@ -25,7 +25,7 @@ Maybe some day soon `xw` will be available?
 
 ## Windows
 Download and install (to system) [this copy](https://gnutoolchains.com/risc-v/) of GCC10. 
-The `minichlink.exe` file is already ready to go in the `minichlink` folder.
+The `minichlink.exe` file is already ready to go in the `minichlink` folder. It requires Microsoft Visual C++ Redistributable to be installed. 
 
 In Windows, if you want to use minichlink with the LinkE, you will need to use [Zadig](https://zadig.akeo.ie/) to install WinUSB to the WCH-Link interface 0.  
 
