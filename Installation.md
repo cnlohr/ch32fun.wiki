@@ -2,7 +2,9 @@ In general, for minichlink, the flashing/debugging utility, you can use the pre-
 
 
 ## Debian and WSL
-`apt-get install build-essential libnewlib-dev gcc-riscv64-unknown-elf libusb-1.0-0-dev libudev-dev`
+`apt-get install build-essential libnewlib-dev gcc-riscv64-unknown-elf libusb-1.0-0-dev libudev-dev gdb-multiarch`
+
+Note that gdb-multiarch is only needed/useful if you want to use gdb. You can still semihost/debug printf without gdb.
 
 ## Arch/Manjaro
 `sudo pacman -S base-devel libusb`
