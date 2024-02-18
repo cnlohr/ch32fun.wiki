@@ -10,6 +10,18 @@ Note that gdb-multiarch is only needed/useful if you want to use gdb. You can st
 `sudo pacman -S base-devel libusb`
  Then from AUR install `riscv64-unknown-elf-gcc, riscv64-unknown-elf-binutils, riscv64-unknown-elf-newlib` (will compile for a long time).
 
+## Fedora
+`dnf install libusb1-devel systemd-devel`
+Install prerequisites from [riscv-gnu-toolchain](https://github.com/riscv-collab/riscv-gnu-toolchain).
+
+```sh
+git clone https://github.com/riscv-collab/riscv-gnu-toolchain
+cd riscv-gnu-toolchain
+./configure --prefix=~/riscv
+make
+```
+Be sure to add "$HOME/riscv/bin" to your PATH in your startup scripts
+
 ## Linux with manual risc-v GCC build (not recommended)
 
 Install prerequisites from [riscv-gnu-toolchain](https://github.com/riscv-collab/riscv-gnu-toolchain).
