@@ -80,6 +80,13 @@ To use the WCH-Link in WSL, it is required to "attach" the USB hardware on the W
 Unlike serial interfaces, by default, the USB device is owned by root, has group set to root and everyone else may only read by default.
 The way to allow non-root users/groups to be able to access devices is via udev rules.
 
+> [!NOTE]
+> If you are on a system that doesn't have `plugdev` or your user is not in plugdev, you will need to add the `plugdev` group and add your user to it:
+> ```
+> sudo groupadd plugdev
+> sudo sudo usermod -aG plugdev YOUR_USERNAME
+> ```
+
 minichlink provides a list of udev rules that allows any user in the plugdev group to be able to interact with the programmers it supports.
 
 You can install and load the required udev rules for minichlink by executing the following commands in the root of this Git repository:
