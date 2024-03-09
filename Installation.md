@@ -86,6 +86,7 @@ The way to allow non-root users/groups to be able to access devices is via udev 
 > sudo groupadd plugdev
 > sudo sudo usermod -aG plugdev YOUR_USERNAME
 > ```
+> More info can be found here: https://github.com/cnlohr/ch32v003fun/pull/287
 
 minichlink provides a list of udev rules that allows any user in the plugdev group to be able to interact with the programmers it supports.
 
