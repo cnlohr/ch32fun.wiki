@@ -10,6 +10,15 @@ Note that gdb-multiarch is only needed/useful if you want to use gdb. You can st
 `sudo pacman -S base-devel libusb`
  Then from AUR install `riscv64-unknown-elf-gcc, riscv64-unknown-elf-binutils, riscv64-unknown-elf-newlib` (will compile for a long time).
 
+> [!NOTE]
+> If you are on a system that doesn't have `plugdev` (like Arch) or your user is not in plugdev, you will need to add the `plugdev` group and add your user to it:
+> ```
+> sudo groupadd plugdev
+> sudo sudo usermod -aG plugdev YOUR_USERNAME
+> ```
+> More info can be found here: https://github.com/cnlohr/ch32v003fun/pull/287
+
+
 ## Fedora
 `dnf install libusb1-devel systemd-devel`
 
@@ -79,14 +88,6 @@ To use the WCH-Link in WSL, it is required to "attach" the USB hardware on the W
 
 Unlike serial interfaces, by default, the USB device is owned by root, has group set to root and everyone else may only read by default.
 The way to allow non-root users/groups to be able to access devices is via udev rules.
-
-> [!NOTE]
-> If you are on a system that doesn't have `plugdev` or your user is not in plugdev, you will need to add the `plugdev` group and add your user to it:
-> ```
-> sudo groupadd plugdev
-> sudo sudo usermod -aG plugdev YOUR_USERNAME
-> ```
-> More info can be found here: https://github.com/cnlohr/ch32v003fun/pull/287
 
 minichlink provides a list of udev rules that allows any user in the plugdev group to be able to interact with the programmers it supports.
 
