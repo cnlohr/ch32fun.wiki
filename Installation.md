@@ -20,6 +20,9 @@ Note that gdb-multiarch is only needed/useful if you want to use gdb. You can st
 
 
 ## Fedora
+`dnf install libusb1-devel systemd-devel arm-none-eabi-newlib gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu make`
+
+### From Source
 `dnf install libusb1-devel systemd-devel`
 
 Install prerequisites from [riscv-gnu-toolchain](https://github.com/riscv-collab/riscv-gnu-toolchain).
