@@ -14,7 +14,7 @@ Note that gdb-multiarch is only needed/useful if you want to use gdb. You can st
 > If you are on a system that doesn't have `plugdev` (like Arch) or your user is not in plugdev, you will need to add the `plugdev` group and add your user to it:
 > ```
 > sudo groupadd plugdev
-> sudo sudo usermod -aG plugdev YOUR_USERNAME
+> sudo usermod -aG plugdev YOUR_USERNAME
 > ```
 > More info can be found here: https://github.com/cnlohr/ch32v003fun/pull/287
 
