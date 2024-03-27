@@ -108,6 +108,7 @@ If you add support for another programmer in minichlink, you will need to add mo
 ## WCH-Link (E)
 
 It enumerates as 2 interfaces.
+
 0. the programming interface.  I can't get anything except the propreitary interface to work.
 1. the built-in usb serial port. You can hook up UART D5=TX to RX and D6=RX to TX of the CH32V003 for printf/debugging, default speed is 115200. Both are optional, connect what you need.
 
