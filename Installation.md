@@ -61,6 +61,8 @@ install the RISC-V toolchain with homebrew following [these instructions](https:
 
 To get `minichlink`, please go to the `minichlink` directory and `make` it or ~~you can use the pre-compiled minichlink~~.
 
+You might need to install `pkg-config` using `brew install pkg-config` to compile minichlink.
+
 After installation you can move on to [Building and Flashing](https://github.com/cnlohr/ch32v003fun/wiki/Building)
 
 ## WCH-Link Hardware access in WSL
