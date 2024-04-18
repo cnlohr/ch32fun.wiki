@@ -4,7 +4,8 @@ Time on the ch32v003 is kept by the SysTick counter (32bit).
 
 ## tick speed
 By default, SysTick will operate at `(SYSTEM_CORE_CLOCK / 8) = 6MHz`.  
-To unlock 48MHz, you need to `#define SYSTICK_USE_HCLK` before including `ch32v003fun.h` and call the `SETUP_SYSTICK_HCLK` macro once afterwards.
+
+To unlock 48MHz, you need to `#define SYSTICK_USE_HCLK 1` before including `ch32v003fun.h`, for example this could be added to `funconfig.h`
 
 |				    | formula		   | 6MHz       | 48MHz
 |-------------------|------------------|------------|--------------
