@@ -7,8 +7,9 @@ In general, for minichlink, the flashing/debugging utility, you can use the pre-
 Note that gdb-multiarch is only needed/useful if you want to use gdb. You can still semihost/debug printf without gdb.
 
 ## Arch/Manjaro
-`sudo pacman -S base-devel libusb`
- Then from AUR install `riscv64-unknown-elf-gcc, riscv64-unknown-elf-binutils, riscv64-unknown-elf-newlib` (will compile for a long time).
+```
+sudo pacman -S base-devel libusb riscv64-elf-gcc riscv64-elf-binutils riscv64-elf-newlib
+```
 
 > [!NOTE]
 > If you are on a system that doesn't have `plugdev` (like Arch) or your user is not in plugdev, you will need to add the `plugdev` group and add your user to it:
@@ -20,7 +21,9 @@ Note that gdb-multiarch is only needed/useful if you want to use gdb. You can st
 
 
 ## Fedora
-`dnf install libusb1-devel systemd-devel arm-none-eabi-newlib gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu make`
+```
+dnf install libusb1-devel systemd-devel arm-none-eabi-newlib gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu make
+```
 
 ### From Source
 `dnf install libusb1-devel systemd-devel`
