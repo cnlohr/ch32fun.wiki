@@ -71,16 +71,18 @@ After installation you can move on to [Building and Flashing](https://github.com
 ## WCH-Link Hardware access in WSL
 To use the WCH-Link in WSL, it is required to "attach" the USB hardware on the Windows side to WSL.  This is achieved using a tool called usbipd.
 
-1. On windows side, install the following MSI https://github.com/dorssel/usbipd-win/releases
+1. On windows side, install the following MSI https://github.com/dorssel/usbipd-win/releases 
+    1. alternatively in powershell: `winget install --interactive --exact dorssel.usbipd-win`
 2. Install the WSL side client:
     * For Debian: 
         `sudo apt-get install usbip hwdata usbutils`
     * For Arch-based:
         `sudo pacman -S usbip hwdata usbutils`
-    * For Ubuntu (not tested):
+    * For Ubuntu:
 ```
-        sudo apt install linux-tools-5.4.0-77-generic linux-tools-virtual hwdata usbutils
-        sudo update-alternatives --install /usr/local/bin/usbip usbip `ls /usr/lib/linux-tools/*/usbip | tail -n1` 20
+sudo apt update
+sudo apt install linux-tools-generic hwdata
+sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-tools/*-generic/usbip 20
 ```
 
 3. Plug in the WCH-Link to USB
