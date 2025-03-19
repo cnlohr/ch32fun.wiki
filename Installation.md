@@ -54,7 +54,7 @@ make
 Maybe some day soon `xw` will be available?
 
 ## Windows
-Download and install (to system) [this copy](https://gnutoolchains.com/risc-v/) of GCC10. 
+Run the powershell script, [install_xpack_gcc.ps1](https://github.com/cnlohr/ch32fun/blob/master/misc/install_xpack_gcc.ps1) from the `misc/` folder.  This will install a well tested version of GCC14.  Alternatively you may use the much smaller sysutils install (to system) [this copy of GCC10.](https://gnutoolchains.com/risc-v/).
 The `minichlink.exe` file is already ready to go in the `minichlink` folder. It requires Microsoft Visual C++ Redistributable to be installed. 
 
 In Windows, if you want to use minichlink with the LinkE, you will need to use [Zadig](https://zadig.akeo.ie/) to install WinUSB to the WCH-Link interface 0.  Or, you can right-click on "WCH-Link_(Interface_0).inf" and say install in your [drivers_for_WCH-LinkE](https://github.com/cnlohr/ch32v003fun/tree/master/misc/drivers_for_WCH-LinkE) folder (in `misc`).
