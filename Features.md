@@ -29,6 +29,8 @@ So unusual risc-v build chains can be used, there is an extra copy of libgcc loc
   * The official [WCH Link-E](http://www.wch-ic.com/products/WCH-Link.html) Programmer.
 ### Demo bootloader
 
+https://github.com/cnlohr/rv003usb/tree/master/bootloader
+
 ### In Progress:
 * Other programmer support (ESP32-S2 works, currently)
 * OpenOCD-compatible build for `minichlink`.
