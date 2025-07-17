@@ -68,7 +68,7 @@ You might need to install `pkg-config` using `brew install pkg-config` to compil
 
 You might need to install `libusb` using `brew install libusb` as well.
 
-After installation you can move on to [Building and Flashing](https://github.com/cnlohr/ch32v003fun/wiki/Building)
+After installation you can move on to [Building and Flashing](https://github.com/cnlohr/ch32fun#building-and-flashing)
 
 ## WCH-Link Hardware access in WSL
 To use the WCH-Link in WSL, it is required to "attach" the USB hardware on the Windows side to WSL.  This is achieved using a tool called usbipd.
