@@ -91,7 +91,7 @@ sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-too
 4. Run Powershell as admin and use the `usbipd list` command to list all connected devices
 5. Find the this device: `1a86:8010  WCH-Link (Interface 0)` and note the busid it is attached to
 6. In powershell, use the command `usbipd bind --busid <BUSID>` to share the device at the busid from the previous step
-7, Next, run this command to attach the device `usbipd attach --wsl --busid <BUSID>
+7, Next, run this command to attach the device `usbipd attach --wsl --busid <BUSID>`
 8. You will hear the windows sound for the USB device being removed (and silently attached to WSL instead)
 9. In WSL, you will now be able to run `lsusb` and see that the SCH-Link is attached
 10. For unknown reasons, you must run make under root access in order to connect to the programmer with minichlink.  Recommend running `sudo make` when building and programming projects using WSL. This may work too (to be confirmed):
