@@ -57,6 +57,15 @@ Maybe some day soon `xw` will be available?
 Run the powershell script, [install_xpack_gcc.ps1](https://github.com/cnlohr/ch32fun/blob/master/misc/install_xpack_gcc.ps1) from the `misc/` folder.  This will install a well tested version of GCC14.  Alternatively you may use the much smaller sysutils install (to system) [this copy of GCC10.](https://gnutoolchains.com/risc-v/).
 The `minichlink.exe` file is already ready to go in the `minichlink` folder. It requires Microsoft Visual C++ Redistributable to be installed. 
 
+Setup Mingw64: https://github.com/niXman/mingw-builds-binaries/releases
+Download one of the `x86_64` versions, extract and copy `mingw64` folder and put it under `C:\mingw64`.
+Next, edit the Environment Variables (search Env, the Advance tab select `Environment Variables`, under `System variables` double click `Path`.
+add a `New` path `C:\mingw64\bin`.
+If you are in vsCode, you have to close all windows and reopening it. Finally, double check that gcc is recognized using this command `gcc -v`
+If you have issues with mingw or need to update it, you need permission to remove the installed folder. Right click on the mingw folder in C:\,
+go to `Security` tab, select the current user, then click `Edit...` to change permissions and check `Full control` to allow removal.
+
+
 In Windows, if you want to use minichlink with the LinkE, you will need to use [Zadig](https://zadig.akeo.ie/) to install WinUSB to the WCH-Link interface 0.  Or, you can right-click on "WCH-Link_(Interface_0).inf" and say install in your [drivers_for_WCH-LinkE](https://github.com/cnlohr/ch32v003fun/tree/master/misc/drivers_for_WCH-LinkE) folder (in `misc`).
 
 ## MacOS 
