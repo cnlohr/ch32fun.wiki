@@ -33,24 +33,11 @@ Install prerequisites from [riscv-gnu-toolchain](https://github.com/riscv-collab
 ```sh
 git clone https://github.com/riscv-collab/riscv-gnu-toolchain
 cd riscv-gnu-toolchain
+git submodule update --init
 ./configure --prefix=~/riscv
 make
 ```
 Be sure to add "$HOME/riscv/bin" to your PATH in your startup scripts
-
-## Linux with manual risc-v GCC build (not recommended)
-
-Install prerequisites from [riscv-gnu-toolchain](https://github.com/riscv-collab/riscv-gnu-toolchain).
-
-You can build the RISC-V toolchain yourself, but be aware it will take about 1-2 hours and use 15GB!
-
-```sh
-git clone https://github.com/riscv-collab/riscv-gnu-toolchain
-cd riscv-gnu-toolchain
-git submodule update --init
-./configure --prefix=/opt/rv32ec --with-arch=rv32ec --with-abi=ilp32e
-make
-```
 Maybe some day soon `xw` will be available?
 
 ## Windows
